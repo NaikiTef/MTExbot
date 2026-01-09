@@ -1,0 +1,18 @@
+# Archivos y carpetas a ignorar
+*.class
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+.idea/
+.vscode/
+out/
+bin/
+target/
+*.iml
+*.ipr
+*.iws
+.tmScrip/
+.tmDataBase/
+.tmDesing/

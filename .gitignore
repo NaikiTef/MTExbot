@@ -1,0 +1,18 @@
+# Archivos y carpetas a ignorar por Git
+*.class
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+# Carpetas de IDE
+.idea/
+.vscode/
+*.iml
+# Salidas de compilación
+/build/
+/bin/
+/out/
+# Archivos de sistema
+node_modules/
+.env
